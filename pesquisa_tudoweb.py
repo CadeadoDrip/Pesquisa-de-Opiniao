@@ -1,0 +1,30 @@
+excelente = 0
+ruim = 0
+
+total_entrevistados = 10
+
+for i in range(1, total_entrevistados + 1):
+    print(f"\nEntrevistado {i}")
+
+    nome = input("Digite o nome: ")
+    idade = int(input("Digite a idade: "))
+
+    print("Opinião sobre o atendimento:")
+    print("1 - EXCELENTE")
+    print("2 - BOM")
+    print("3 - RUIM")
+
+    opiniao = int(input("Digite a opção: "))
+
+    if opiniao == 1:
+        excelente += 1
+        print("Resposta registrada: EXCELENTE")
+    elif opiniao == 3:
+        ruim += 1
+        print("Resposta registrada: RUIM")
+    else:
+        print("Resposta registrada: BOM")
+
+print("\nResumo da pesquisa")
+print(f"Quantidade de respostas EXCELENTE: {excelente}")
+print(f"Quantidade de respostas RUIM: {ruim}")
